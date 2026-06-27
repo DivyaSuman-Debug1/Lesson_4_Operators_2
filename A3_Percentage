@@ -1,0 +1,6 @@
+#Done
+a, b, c, d=(40, 100, 50, 80)
+sum=a+b+c+d
+p=sum/400*100
+print(p, sum)
+#Finished

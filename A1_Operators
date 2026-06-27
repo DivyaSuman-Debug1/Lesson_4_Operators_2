@@ -1,0 +1,9 @@
+Tree1 = 20 
+Tree2 = 30 
+Tree3 = 40 
+Tree4 = 50 
+Tree5 = 60 
+sum= Tree1+Tree2+Tree3+Tree4+Tree5
+avg= sum//5 
+print("Average Tree Value =", avg)
+print("Total Sum of Trees =", sum)
